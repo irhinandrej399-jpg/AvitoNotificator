@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.codex/skills/project-handoff/scripts/session_hook.py",
+            "statusMessage": "Загрузка состояния проекта"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.codex/skills/project-handoff/scripts/session_hook.py",
+            "statusMessage": "Сверка состояния проекта"
+          }
+        ]
+      }
+    ]
+  }
+}
